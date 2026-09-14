@@ -6,22 +6,22 @@ the shift totals up into weekly and monthly reports.
 
 ## Download
 
-**[⬇ DailyCashCalculator-3.3.apk](https://github.com/daniel-yu-gold/calculator-app/raw/main/DailyCashCalculator-3.3.apk)**
+**[⬇ DailyCashCalculator-3.4.apk](https://github.com/daniel-yu-gold/calculator-app/raw/main/DailyCashCalculator-3.4.apk)**
 
 Each release also keeps its own file name, so the link above always serves exactly this version (the unversioned `DailyCashCalculator.apk` can lag a few minutes behind while GitHub's cache refreshes).
 
 | | |
 |---|---|
-| Version | 3.3 |
-| Size | 41,466 bytes |
-| MD5 | `6a4421275a6a701e1b2992b86d4327fc` |
+| Version | 3.4 |
+| Size | 45,562 bytes |
+| MD5 | `34340734c2df045687368789ac4469dd` |
 | Package | `com.happyfrog.dailycash` |
 | Requires | Android 7.0 (API 24) or newer |
 
 If a browser keeps handing you an older file, use this direct link — it is pinned to the exact commit and can never be stale:
-https://raw.githubusercontent.com/daniel-yu-gold/calculator-app/73ed6a2/DailyCashCalculator-3.3.apk
+https://raw.githubusercontent.com/daniel-yu-gold/calculator-app/main/DailyCashCalculator-3.4.apk
 
-How to tell what is installed: tap the gear ⚙ in the app — the last line of Settings reads `v3.3 · built 09-03-2026`.
+How to tell what is installed: tap the gear ⚙ in the app — the last line of Settings reads `v3.4 · built 09-14-2026`.
 
 ## Install
 
