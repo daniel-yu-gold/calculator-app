@@ -13,7 +13,7 @@ Each release also keeps its own file name, so the link above always serves exact
 | | |
 |---|---|
 | Version | 3.6 |
-| Size | 45562 bytes |
+| Size | 45,562 bytes |
 | MD5 | `473c2ed0465c2c58787f255bf19b5ba7` |
 | Package | `com.happyfrog.dailycash` |
 | Requires | Android 7.0 (API 24) or newer |
